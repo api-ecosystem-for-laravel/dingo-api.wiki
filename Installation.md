@@ -16,7 +16,7 @@ You must then modify your `composer.json` file and run `composer update` to incl
 
 ```json
 "require": {
-    "dingo/api": "^3.0.0"
+    "dingo/api": "^4.0"
 }
 ```
 
