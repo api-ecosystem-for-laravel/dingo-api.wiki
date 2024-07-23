@@ -2,4 +2,4 @@ The API will generally work with all other packages, however, some Laravel speci
 
 **There are no incompatible packages at this time.**
 
-[← Commands](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Commands) | [Commands →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Known-Issues)
+[← Commands](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Commands) | [Known Issues →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Known-Issues)
