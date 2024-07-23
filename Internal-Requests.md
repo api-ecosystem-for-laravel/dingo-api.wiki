@@ -159,4 +159,4 @@ try {
 }
 ```
 
-[← Authentication](https://github.com/dingo/api/wiki/Authentication) | [OAuth 2.0 →](https://github.com/dingo/api/wiki/OAuth-2.0)
+[← Authentication](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Authentication) | [OAuth 2.0 →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/OAuth-2.0)
