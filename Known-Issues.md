@@ -12,3 +12,5 @@ The solution is to add the following line to the **register()** method of your *
         //
     }
 ```
+
+[← Package Incompatibilities](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Package-Incompatibilities) | [Miscellaneous →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Miscellaneous)
