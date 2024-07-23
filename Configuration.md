@@ -184,4 +184,4 @@ You can configure this in your `.env` file.
 API_DEBUG=true
 ```
 
-[← Installation](https://github.com/dingo/api/wiki/Installation) | [Creating API Endpoints →](https://github.com/dingo/api/wiki/Creating-API-Endpoints)
+[← Installation](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Installation) | [Creating API Endpoints →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Creating-API-Endpoints)
