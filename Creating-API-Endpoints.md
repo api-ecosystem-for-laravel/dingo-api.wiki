@@ -95,4 +95,4 @@ $ php artisan api:routes
 
 This command behaves the same as the `route:list` command that Laravel ships with.
 
-[← Configuration](https://github.com/dingo/api/wiki/Configuration) | [Responses →](https://github.com/dingo/api/wiki/Responses)
+[← Configuration](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Configuration) | [Responses →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Responses)
