@@ -109,4 +109,4 @@ The `$binding` parameter may be useful should your transformation layer include 
 
 The `$request` parameter is the current HTTP request being executed and is useful when your transformation layer requires query string values or other related data.
 
-[← Errors And Error Responses](https://github.com/dingo/api/wiki/Errors-And-Error-Responses) | [Authentication →](https://github.com/dingo/api/wiki/Authentication)
+[← Errors And Error Responses](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Errors-And-Error-Responses) | [Authentication →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Authentication)
