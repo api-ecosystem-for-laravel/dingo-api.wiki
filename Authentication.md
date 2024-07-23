@@ -299,4 +299,4 @@ $api->version('v1', function ($api) {
 });
 ```
 
-[← Transformers](https://github.com/dingo/api/wiki/Transformers) | [Rate Limiting →](https://github.com/dingo/api/wiki/Rate-Limiting)
+[← Transformers](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Transformers) | [Rate Limiting →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Rate-Limiting)
