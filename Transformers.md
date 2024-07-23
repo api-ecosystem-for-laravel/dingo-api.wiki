@@ -23,7 +23,7 @@ app('Dingo\Api\Transformer\Factory')->register('User', 'UserTransformer');
 
 #### Use The Response Builder
 
-Refer to the [Response Builder](https://github.com/dingo/api/wiki/Responses#response-builder) chapter for help on how to do this.
+Refer to the [Response Builder](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Responses#response-builder) chapter for help on how to do this.
 
 ### Fractal
 
