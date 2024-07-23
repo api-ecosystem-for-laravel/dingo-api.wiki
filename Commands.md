@@ -64,4 +64,4 @@ $ php artisan api:docs --name Example --use-version v2 --output-file /path/to/do
 
 To avoid defining the name and version manually, you can configure defaults in your configuration file or environment file. For more see the [configuration](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Configuration) chapter.
 
-[← API Blueprint Documentation](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/API-Blueprint-Documentation)
+[← API Blueprint Documentation](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/API-Blueprint-Documentation) | [Package Incompatibilities →](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Package-Incompatibilities)
