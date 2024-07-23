@@ -14,3 +14,6 @@ The Dingo API package is meant to provide you, the developer, with a set of tool
 12. [API Blueprint Documentation](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/API-Blueprint-Documentation)
 13. [Commands](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Commands)
 14. [Package Incompatibilities](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Package-Incompatibilities)
+15. [Known Issues](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Known-Issues)
+16. [Miscellaneous](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Miscellaneous)
+17. [Ongoing Work](https://github.com/api-ecosystem-for-laravel/dingo-api/wiki/Ongoing-Work)
